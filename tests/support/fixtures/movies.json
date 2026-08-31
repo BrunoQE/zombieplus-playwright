@@ -1,0 +1,122 @@
+{
+  "guerra_mundial_z": {
+    "title": "Guerra Mundial Z",
+    "overview": "Um ex-investigador das Nações Unidas viaja pelo mundo em uma corrida contra o tempo para encontrar uma forma de conter uma pandemia que transforma pessoas em criaturas violentas.",
+    "company": "Paramount Pictures",
+    "release_year": 2013,
+    "featured": false,
+    "cover": "/images/world-war-z.png"
+  },
+  "resident_evil_o_hospede_maldito": {
+    "title": "Resident Evil: O Hóspede Maldito",
+    "overview": "Uma unidade militar especial precisa enfrentar uma inteligência artificial e uma horda de criaturas infectadas após a liberação de um vírus mortal em um laboratório subterrâneo.",
+    "company": "Screen Gems",
+    "release_year": 2002,
+    "featured": false,
+    "cover": "/images/resident-evil.png"
+  },
+  "exterminio": {
+    "title": "Extermínio",
+    "overview": "Após acordar de um coma, um homem encontra Londres praticamente abandonada e descobre que um vírus altamente contagioso transformou grande parte da população em seres extremamente agressivos.",
+    "company": "Fox Searchlight Pictures",
+    "release_year": 2002,
+    "featured": false,
+    "cover": "/images/28-days-later.png"
+  },
+  "exterminio_2": {
+    "title": "Extermínio 2",
+    "overview": "Meses após uma epidemia devastar o Reino Unido, sobreviventes começam a retornar para Londres, mas um novo surto coloca novamente toda a população em perigo.",
+    "company": "20th Century Fox",
+    "release_year": 2007,
+    "featured": false,
+    "cover": "/images/28-weeks-later.png"
+  },
+  "madrugada_dos_mortos": {
+    "title": "Madrugada dos Mortos",
+    "overview": "Durante um apocalipse zumbi, um grupo de sobreviventes se refugia dentro de um shopping center enquanto tenta encontrar uma maneira de escapar da cidade.",
+    "company": "Universal Pictures",
+    "release_year": 2004,
+    "featured": false,
+    "cover": "/images/dawn-of-the-dead.png"
+  },
+  "a_noite_dos_mortos_vivos": {
+    "title": "A Noite dos Mortos-Vivos",
+    "overview": "Um grupo de desconhecidos fica preso em uma casa isolada enquanto cadáveres reanimados começam a atacar pessoas por toda a região.",
+    "company": "Continental Distributing",
+    "release_year": 1968,
+    "featured": false,
+    "cover": "/images/night-of-the-living-dead.png"
+  },
+  "todo_mundo_quase_morto": {
+    "title": "Todo Mundo Quase Morto",
+    "overview": "Um vendedor comum precisa lidar com seus problemas pessoais enquanto tenta salvar amigos e familiares durante uma inesperada invasão de zumbis.",
+    "company": "Universal Pictures",
+    "release_year": 2004,
+    "featured": false,
+    "cover": "/images/shaun-of-the-dead.png"
+  },
+  "zumbilandia": {
+    "title": "Zumbilândia",
+    "overview": "Em um mundo dominado por zumbis, um jovem extremamente cauteloso se junta a outros sobreviventes em uma viagem pelos Estados Unidos.",
+    "company": "Sony Pictures Releasing",
+    "release_year": 2009,
+    "featured": false,
+    "cover": "/images/zombieland.png"
+  },
+  "zumbilandia_atire_duas_vezes": {
+    "title": "Zumbilândia: Atire Duas Vezes",
+    "overview": "O grupo de sobreviventes continua sua jornada pelos Estados Unidos enquanto enfrenta novas espécies de zumbis e outros sobreviventes.",
+    "company": "Sony Pictures Releasing",
+    "release_year": 2019,
+    "featured": false,
+    "cover": "/images/zombieland-double-tap.png"
+  },
+  "invasao_zumbi": {
+    "title": "Invasão Zumbi",
+    "overview": "Passageiros de um trem de alta velocidade precisam lutar pela sobrevivência quando uma epidemia transforma grande parte da população da Coreia do Sul em zumbis.",
+    "company": "Next Entertainment World",
+    "release_year": 2016,
+    "featured": false,
+    "cover": "/images/train-to-busan.png"
+  },
+  "invasao_zumbi_2_peninsula": {
+    "title": "Invasão Zumbi 2: Península",
+    "overview": "Quatro anos após um surto zumbi devastar a Coreia do Sul, um ex-soldado retorna à península contaminada para cumprir uma perigosa missão.",
+    "company": "Next Entertainment World",
+    "release_year": 2020,
+    "featured": false,
+    "cover": "/images/peninsula.png"
+  },
+  "eu_sou_a_lenda": {
+    "title": "Eu Sou a Lenda",
+    "overview": "Um cientista aparentemente imune a uma epidemia vive sozinho em Nova York enquanto procura uma cura e enfrenta criaturas infectadas que dominam a cidade durante a noite.",
+    "company": "Warner Bros. Pictures",
+    "release_year": 2007,
+    "featured": false,
+    "cover": "/images/i-am-legend.png"
+  },
+  "rec": {
+    "title": "Rec",
+    "overview": "Uma repórter e seu cinegrafista acompanham bombeiros durante uma ocorrência em um prédio residencial e acabam presos no local durante um misterioso surto infeccioso.",
+    "company": "Filmax",
+    "release_year": 2007,
+    "featured": false,
+    "cover": "/images/rec.png"
+  },
+  "army_of_the_dead_invasao_em_las_vegas": {
+    "title": "Army of the Dead: Invasão em Las Vegas",
+    "overview": "Após Las Vegas ser isolada devido a um surto zumbi, um grupo de mercenários entra na cidade para realizar um grande roubo antes que a região seja destruída.",
+    "company": "Netflix",
+    "release_year": 2021,
+    "featured": false,
+    "cover": "/images/army-of-the-dead.png"
+  },
+  "meu_namorado_e_um_zumbi": {
+    "title": "Meu Namorado é um Zumbi",
+    "overview": "Durante um apocalipse zumbi, um jovem morto-vivo começa a desenvolver sentimentos por uma garota humana, iniciando uma transformação inesperada.",
+    "company": "Summit Entertainment",
+    "release_year": 2013,
+    "featured": false,
+    "cover": "/images/warm-bodies.png"
+  }
+}
